@@ -1,0 +1,1 @@
+A simple console application which can index a drive and write the folder structure and file paths to a json file. I personally use it in combination with the Windows Task Scheduler to keep an up-to-date json with all of the files on the HDD of my server.
